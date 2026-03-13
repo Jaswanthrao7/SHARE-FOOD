@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Donation Awareness - Save Food. Feed Lives.</title>
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-theme="dark">
+    <!-- Custom Animated Cursor -->
+    <div class="cursor-crosshair">
+        <span class="edge-x"></span>
+        <span class="edge-y"></span>
+        <span class="dot"></span>
+    </div>
+    <div class="cursor-glow"></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar" data-animate="slide-down">
+        <div class="logo">
+            <i class="fa-solid fa-cookie-bite"></i> ShareFood
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#awareness">Awareness</a></li>
+            <li><a href="#how-to-donate">Donate</a></li>
+            <li><a href="#ngos">NGOs</a></li>
+            <li><a href="#community">Community</a></li>
+            <li><a href="#impact">Impact</a></li>
+        </ul>
+        <div class="nav-controls">
+            <div class="theme-toggle">
+                <i class="fa-solid fa-moon" id="theme-icon"></i>
+            </div>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Floating abstract shapes (CSS) -->
+        <div class="shape shape-1" data-animate="fade-in-delayed"></div>
+        <div class="shape shape-2" data-animate="fade-in-delayed" style="animation-delay: 0.5s"></div>
+        <div class="shape shape-3" data-animate="fade-in-delayed" style="animation-delay: 1s"></div>
+        
+        <div class="hero-content">
+            <h1 class="glitch" data-animate="slide-up" data-text="Save Food. Feed Lives.">Save Food. Feed Lives.</h1>
+            <p data-animate="slide-up" style="animation-delay: 0.2s">Join the movement to reduce food waste and support communities in need. Every meal matters in our mission towards a sustainable future.</p>
+            <a href="#how-to-donate" class="btn-neon" data-animate="zoom-in" style="animation-delay: 0.4s">Donate Surplus Food</a>
+        </div>
+    </section>
+
+    <!-- Food Waste Awareness Section -->
+    <section id="awareness" class="section">
+        <h2 class="section-title">The Hidden Crisis</h2>
+        <div class="stats-container">
+            <div class="stat-card glass-panel" data-reveal="bottom">
+                <i class="fa-solid fa-trash stat-icon"></i>
+                <h3 class="counter" data-target="1300000000">0</h3>
+                <p>Tons of Food Wasted Yearly</p>
+            </div>
+            <div class="stat-card glass-panel" data-reveal="bottom" style="transition-delay: 0.2s">
+                <i class="fa-solid fa-person-praying stat-icon"></i>
+                <h3 class="counter" data-target="828000000">0</h3>
+                <p>People Facing Hunger</p>
+            </div>
+            <div class="stat-card glass-panel" data-reveal="bottom" style="transition-delay: 0.4s">
+                <i class="fa-solid fa-utensils stat-icon"></i>
+                <h3 class="counter" data-target="5000000">0</h3>
+                <p>Meals Saved by Us</p>
+            </div>
+        </div>
+        <div class="awareness-info glass-panel" data-reveal="bottom">
+            <p>Around one-third of the world's food is lost or wasted every year. At the same time, a growing number of people struggle to find their next meal. We can alter this bleak reality through conscious steps and community collaboration.</p>
+        </div>
+    </section>
+
+    <!-- How to Donate Section -->
+    <section id="how-to-donate" class="section">
+        <h2 class="section-title">How It Works</h2>
+        <div class="timeline">
+            <div class="timeline-step glass-panel" data-reveal="left">
+                <div class="step-icon"><i class="fa-solid fa-box-open"></i></div>
+                <h3>1. Identify Surplus</h3>
+                <p>Gather quality surplus food from events, restaurants, or households.</p>
+            </div>
+            <div class="timeline-step glass-panel" data-reveal="left" style="transition-delay: 0.2s">
+                <div class="step-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>2. Ensure Safety</h3>
+                <p>Pack the food properly safely. Avoid spoiled or expired items entirely.</p>
+            </div>
+            <div class="timeline-step glass-panel" data-reveal="left" style="transition-delay: 0.4s">
+                <div class="step-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+                <h3>3. Contact Us</h3>
+                <p>Connect with a local organization or use our direct forms to request a pickup.</p>
+            </div>
+            <div class="timeline-step glass-panel" data-reveal="left" style="transition-delay: 0.6s">
+                <div class="step-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                <h3>4. Schedule Pickup</h3>
+                <p>Our volunteers will arrive to pick up and distribute it swiftly to those in need.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Organizations/NGOs Section -->
+    <section id="ngos" class="section">
+        <h2 class="section-title">Trusted Partners</h2>
+        <div class="ngo-grid">
+            <div class="ngo-card glass-panel tilt-card" data-reveal="bottom">
+                <div class="ngo-logo">
+                    <i class="fa-solid fa-bowl-rice"></i>
+                </div>
+                <h3>FeedTheHungry</h3>
+                <p>Working diligently in urban areas to distribute surplus restaurant food efficiently.</p>
+                <a href="#" class="btn-outline">Learn More</a>
+            </div>
+            <div class="ngo-card glass-panel tilt-card" data-reveal="bottom" style="transition-delay: 0.2s">
+                <div class="ngo-logo">
+                    <i class="fa-solid fa-earth-americas"></i>
+                </div>
+                <h3>Global FoodBank</h3>
+                <p>Providing essential canned and dry goods to affected families globally.</p>
+                <a href="#" class="btn-outline">Learn More</a>
+            </div>
+            <div class="ngo-card glass-panel tilt-card" data-reveal="bottom" style="transition-delay: 0.4s">
+                <div class="ngo-logo">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <h3>ZeroWaste Initiative</h3>
+                <p>Aiming to reduce food waste in corporate cafeterias by 50% year over year.</p>
+                <a href="#" class="btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Involvement Section -->
+    <section id="community" class="section">
+        <h2 class="section-title">Get Involved</h2>
+        <div class="community-grid">
+            <div class="community-option glass-panel" data-reveal="right">
+                <h3><i class="fa-solid fa-users"></i> Volunteer</h3>
+                <p>Help us transport food and coordinate local drives.</p>
+                <a href="#" class="btn-neon small">Join Now</a>
+            </div>
+            <div class="community-option glass-panel" data-reveal="right" style="transition-delay: 0.2s">
+                <h3><i class="fa-solid fa-store"></i> Restaurants</h3>
+                <p>Partner with us for daily end-of-day surplus collection.</p>
+                <label class="toggle-switch">
+                    <input type="checkbox">
+                    <span class="slider"></span>
+                </label>
+                <span class="toggle-label">Become Partner</span>
+            </div>
+            <div class="community-option glass-panel" data-reveal="right" style="transition-delay: 0.4s">
+                <h3><i class="fa-solid fa-calendar-days"></i> Host a Drive</h3>
+                <p>Start a local area food drive effectively in your community.</p>
+                <a href="#" class="btn-neon small">Start Drive</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stories Section -->
+    <section id="impact" class="section">
+        <h2 class="section-title">Impact Stories</h2>
+        <div class="impact-container">
+            <div class="impact-item glass-panel" data-reveal="left">
+                <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Volunteers distributing food">
+                <div class="impact-text">
+                    <h3>A City Transformed</h3>
+                    <p>By connecting local restaurants directly with shelters, our network reduced local waste by 40% and served over 100,000 meals in just six months.</p>
+                </div>
+            </div>
+            <div class="impact-item glass-panel reverse" data-reveal="right">
+                <img src="https://images.unsplash.com/photo-1593113565630-1deef3834a36?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Happy family receiving meal">
+                <div class="impact-text">
+                    <h3>Hope for Families</h3>
+                    <p>"The food donations have helped my family survive tough times. Knowing that nothing goes to waste and people care means everything to our community." - Maria S.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content glass-panel">
+            <div class="footer-brand">
+                <h2>ShareFood</h2>
+                <p>Innovating food distribution to end hunger.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#awareness">Awareness</a>
+                <a href="#how-to-donate">Donate</a>
+                <a href="#ngos">NGOs</a>
+            </div>
+            <div class="footer-socials">
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ShareFood Project (PS-101). Crafted with <i class="fa-solid fa-heart" style="color: var(--primary-purple);"></i> for a better future.</p>
+        </div>
+    </footer>
+
+    <!-- JS Link -->
+    <script src="script.js"></script>
+</body>
+</html>
